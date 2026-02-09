@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buscador de CEPs</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="title">Buscador de CEPs</header>
+
+    <div class="formSearch">
+      <input id="cep" type="text" placeholder="Digite o CEP" />
+      <button onclick="searchCep()">Pesquisar</button>
+      <button onclick="limparCampos()">Limpar</button>
+    </div>
+
+    <p id="mensagem" class="mensagem"></p>
+
+    <div class="infoCep">
+      <p><b>Logradouro:</b> <span id="rua"></span></p>
+      <p><b>Bairro:</b> <span id="bairro"></span></p>
+      <p><b>Localidade:</b> <span id="localidade"></span></p>
+      <p><b>Estado:</b> <span id="estado"></span></p>
+    </div>
+
+    <footer class="footer">
+      <p>© 2026 • Buscador de CEPs</p>
+      <p>Desenvolvido por Ryan</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
